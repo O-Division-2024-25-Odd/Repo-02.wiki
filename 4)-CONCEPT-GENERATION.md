@@ -2830,6 +2830,9 @@ c |   |   |   |   |  
 ![image](https://github.com/user-attachments/assets/6cc8f05c-e31f-4f6d-b76d-b9c41ea8f30c)
 ![image](https://github.com/user-attachments/assets/c43d82e9-fc8f-4ded-a90d-298626e1b7b7)
  # **Generated concepts**
+![image](https://github.com/user-attachments/assets/d61c661d-3b27-4dd8-a146-206ee74e4cee)
+### **Design 01**
+![image](https://github.com/user-attachments/assets/50051290-d3ba-4d0d-8f6e-4686aec3554b)
 
 ### Design 02
 ![image](https://github.com/user-attachments/assets/04a6ecd4-7680-48cf-bf8a-d34753339df6)
