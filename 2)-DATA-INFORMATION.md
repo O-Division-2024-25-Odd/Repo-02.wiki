@@ -8,4 +8,7 @@
 
 
 # **PRAVEEN KATAGERI**
-![image](https://github.com/user-attachments/assets/01933d6f-61a5-43ab-abbd-ea2987cc9839)
+
+
+
+![image](https://github.com/user-attachments/assets/cf3d4055-a9f8-47ad-97ce-d34c12d65dc0)
