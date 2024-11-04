@@ -4324,7 +4324,8 @@ div.WordSection1
 ![image](https://github.com/user-attachments/assets/50051290-d3ba-4d0d-8f6e-4686aec3554b)
 
 ### Design 02
-![image](https://github.com/user-attachments/assets/04a6ecd4-7680-48cf-bf8a-d34753339df6)
+![image](https://github.com/user-attachments/assets/c4f22e01-da37-40dc-95a0-de5782666188)
+
 
 ### Design 03
 ![image](https://github.com/user-attachments/assets/5247b2fb-1fbb-46a2-8da7-7352a072b4c1)
