@@ -2255,7 +2255,7 @@ div.WordSection1
 
 
 # **Selected design**
-![image](https://github.com/user-attachments/assets/428a8c3a-2bca-47fa-9686-5c14b7f81a98)
+![WhatsApp Image 2025-01-14 at 19 53 59_0f254156](https://github.com/user-attachments/assets/a7e2bf3a-1c5d-4fd4-a836-2406000a52f9)
 
 
 
