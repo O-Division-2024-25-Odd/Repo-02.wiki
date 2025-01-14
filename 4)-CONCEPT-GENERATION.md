@@ -4331,4 +4331,5 @@ div.WordSection1
 ![image](https://github.com/user-attachments/assets/5247b2fb-1fbb-46a2-8da7-7352a072b4c1)
 
 ### Design 04
-![image](https://github.com/user-attachments/assets/0da1aaa6-eb89-4743-9b9d-5d96a31ef2eb)
+![WhatsApp Image 2025-01-14 at 19 53 59_0f254156](https://github.com/user-attachments/assets/57def617-2a85-4599-84ff-bc2dbdcd28e8)
+
