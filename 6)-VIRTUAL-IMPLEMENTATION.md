@@ -50,6 +50,9 @@
 ## **7)ADDING SMALL GEARS TO SUPPORTING RING**
 ![image](https://github.com/user-attachments/assets/e4e8aa8a-a491-42e4-8f66-164043cc5b74)
 
+## **8)Base for object with standing table**
+![image](https://github.com/user-attachments/assets/476bab49-bd2c-4214-9e35-394a4798f294)
+
 
 # **FLOW CHART**
 ![image](https://github.com/user-attachments/assets/b011a9be-be53-4b6a-99fd-567da7412ada)
