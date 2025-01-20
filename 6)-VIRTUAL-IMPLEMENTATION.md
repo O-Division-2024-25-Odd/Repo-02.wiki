@@ -53,6 +53,10 @@
 ## **8)Base for object with standing table**
 ![image](https://github.com/user-attachments/assets/476bab49-bd2c-4214-9e35-394a4798f294)
 
+## **9)Final assembly**
+![image](https://github.com/user-attachments/assets/a70d889a-a685-41bb-9b02-0d6e8b7d26db)
+
+
 
 # **FLOW CHART**
 ![image](https://github.com/user-attachments/assets/b011a9be-be53-4b6a-99fd-567da7412ada)
