@@ -114,8 +114,8 @@ The torque acting on it is = F * inner radius of second gear
  
 Torque max is = FoS * torque
 
-              = 1.5 *  0.24777 = 0.37166
+              = 1.5 *  0.24777 =0.6523
 
-Torque in kg-cm = (0.37166*100)/9.8 = 3.792kg-cm
+Torque in kg-cm = (0.6523*100)/9.8 = 6.6561kg-cm OR approximately 8kg-cm
 
-### The torque max in kg-cm for Nema 17 stepper motor is 3.792kg-cm.
+### The torque max in kg-cm for Nema 17 stepper motor is 8kg-cm.
