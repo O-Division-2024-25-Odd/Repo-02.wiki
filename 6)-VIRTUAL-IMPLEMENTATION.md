@@ -63,5 +63,5 @@
 
 
 # **CIRCUIT DIAGRAM**
-![WhatsApp Image 2024-12-09 at 10 04 09_3bccbccf](https://github.com/user-attachments/assets/52bcce4a-c1e8-4ca3-a58a-a884b79640b4)
+![image](https://github.com/user-attachments/assets/d08909cb-4caf-4b55-bf2d-9aa533d76228)
 
