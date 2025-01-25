@@ -59,8 +59,7 @@
 
 
 # **FLOW CHART**
-![image](https://github.com/user-attachments/assets/b011a9be-be53-4b6a-99fd-567da7412ada)
-
+![image](https://github.com/user-attachments/assets/af544e22-03fb-4183-984b-8f1dfd156354)
 
 # **CIRCUIT DIAGRAM**
 ![image](https://github.com/user-attachments/assets/d08909cb-4caf-4b55-bf2d-9aa533d76228)
