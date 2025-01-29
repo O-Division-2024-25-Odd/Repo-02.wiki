@@ -783,7 +783,7 @@ Design a automatic 3D scanner machine, which is able | to scan object easily, it
 
 
 ##                                                                **Version 1.2**     
-Design a automatic 3D scanner machine, which is able  to scan object easily, it should be portable and user friendly and  the materials used to prepare the model should be non toxic.  The cost of the machine should be less than 4000,  it should weight less than 2kg , object size should be around 8 to 10cm and it's dimension is 1.5ft in all side, and it should work fine for atleast 10-12 turns... 
+Design a automatic 3D scanner machine, which is able  to scan object easily, it should be portable and user friendly and  the materials used to prepare the model should be non toxic.  The cost of the machine should be less than 5000,  it should weight less than 5kg , object size should be around 8 to 10cm and it's dimension is 1.5ft in all side.
 
 
  
